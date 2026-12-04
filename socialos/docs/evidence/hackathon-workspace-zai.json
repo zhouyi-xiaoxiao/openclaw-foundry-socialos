@@ -1,0 +1,950 @@
+{
+  "responseId": "workspace_dbf9796e045547bda21c85513e2bac64",
+  "intent": "mixed",
+  "bountyMode": "z-ai-general",
+  "summary": "Hi Weihao, great meeting you at the London builder event. I really enjoyed our conversation about builder communities and the potential for operator dashboards. Would love to stay in touch and explore how we might collaborate. Let me know if you'd be open to a quick chat sometime.",
+  "presentation": {
+    "mode": "capture",
+    "answer": "Hi Weihao, great meeting you at the London builder event. I really enjoyed our conversation about builder communities and the potential for operator dashboards. Would love to stay in touch and explore how we might collaborate. Let me know if…",
+    "primaryCard": {
+      "type": "draft",
+      "kicker": "Draft ready",
+      "title": "LinkedIn · London builder-community organiser follow-up",
+      "body": "I turned a real conversation with Weihao Lin and the London builder-community organiser circle into a local-first SocialOS flow: one note becomes relationship memory, linked events, pla…",
+      "subtitle": "",
+      "href": "/drafts?eventId=event_demo_campaign",
+      "badges": [
+        "en",
+        "L1 Assisted"
+      ],
+      "detailLines": [
+        "Entry: LinkedIn publish surface"
+      ]
+    },
+    "related": {
+      "people": [
+        {
+          "type": "contact",
+          "kicker": "Contact",
+          "title": "Weihao Lin",
+          "body": "Talked about builder communities, operator dashboards, and how SocialOS could support organiser follow-up.",
+          "subtitle": "",
+          "href": "/people/person_demo_lilei",
+          "badges": [
+            "london-hackathon",
+            "imperial",
+            "organiser"
+          ],
+          "detailLines": [
+            "Next follow-up: 2026-03-10T00:43:55.394Z",
+            "Updated: 2026-03-08T00:23:55.394Z"
+          ]
+        },
+        {
+          "type": "contact",
+          "kicker": "Contact",
+          "title": "Vivian Qiao",
+          "body": "Met at a professional networking event.",
+          "subtitle": "",
+          "href": "/people/person_demo_vivian_qiao",
+          "badges": [
+            "lawyer",
+            "ip",
+            "cross-border"
+          ],
+          "detailLines": [
+            "Next follow-up: 2026-03-13T00:43:55.398Z",
+            "Updated: 2026-03-08T00:03:55.398Z"
+          ]
+        },
+        {
+          "type": "contact",
+          "kicker": "Contact",
+          "title": "Helen Foster",
+          "body": "Met through a fictional early-career fellowship programme.",
+          "subtitle": "",
+          "href": "/people/person_demo_helen_foster",
+          "badges": [
+            "enterprise",
+            "innovation",
+            "bristol"
+          ],
+          "detailLines": [
+            "Next follow-up: 2026-03-18T00:43:55.407Z",
+            "Updated: 2026-03-07T22:43:55.407Z"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "event",
+          "kicker": "Event",
+          "title": "London builder-community organiser follow-up",
+          "body": "Turned one London organiser conversation into a SocialOS follow-up, draft, and reflection loop.",
+          "subtitle": "",
+          "href": "/drafts?eventId=event_demo_campaign",
+          "badges": [
+            "builders and community organisers"
+          ],
+          "detailLines": [
+            "Created: 2026-03-07T23:33:55.408Z"
+          ]
+        },
+        {
+          "type": "event",
+          "kicker": "Event",
+          "title": "a Chinese city Chamber cross-border legal follow-up",
+          "body": "Captured the Vivian Qiao relationship thread from a a Chinese city Chamber event into a reusable follow-up context.",
+          "subtitle": "",
+          "href": "/drafts?eventId=event_demo_chengdu_chamber_circle",
+          "badges": [
+            "cross-border founders and legal operators"
+          ],
+          "detailLines": [
+            "Created: 2026-03-07T20:23:55.410Z"
+          ]
+        }
+      ],
+      "drafts": [
+        {
+          "type": "draft",
+          "kicker": "Draft",
+          "title": "LinkedIn · London builder-community organiser follow-up",
+          "body": "I turned a real conversation with Weihao Lin and the London builder-community organiser circle into a local-first SocialOS flow: one note becomes relationship memory, linked events, pla…",
+          "subtitle": "",
+          "href": "/drafts?eventId=event_demo_campaign",
+          "badges": [
+            "en",
+            "L1 Assisted"
+          ],
+          "detailLines": [
+            "Entry: LinkedIn publish surface"
+          ]
+        },
+        {
+          "type": "draft",
+          "kicker": "Draft",
+          "title": "Rednote · London builder-community organiser follow-up",
+          "body": "This Rednote-ready draft turns one real London builder-community organiser conversation into a visual SocialOS story: one note becomes a contact card, an event trail, and fresh content id…",
+          "subtitle": "",
+          "href": "/drafts?eventId=event_demo_campaign",
+          "badges": [
+            "zh",
+            "L1 Assisted"
+          ],
+          "detailLines": [
+            "Entry: Rednote publish surface"
+          ]
+        },
+        {
+          "type": "draft",
+          "kicker": "Draft",
+          "title": "Instagram · London builder-community organiser follow-up",
+          "body": "Today I turned one real conversation with London builder-community organiser Weihao Lin into a SocialOS loop that keeps people, context, and follow-up alive.",
+          "subtitle": "",
+          "href": "/drafts?eventId=event_demo_campaign",
+          "badges": [
+            "en",
+            "L1 Assisted"
+          ],
+          "detailLines": [
+            "Entry: Instagram publish surface"
+          ]
+        }
+      ],
+      "mirror": [
+        {
+          "type": "mirror",
+          "kicker": "Mirror",
+          "title": "Weekly reflection",
+          "body": "This week centered on energized (1), social (1), stretched (1). Strongest lift: After a day of strong product conversations, I felt energized and wanted to lock in the follow-up quickly. Watch-out: A…",
+          "subtitle": "",
+          "href": "/self-mirror",
+          "badges": [
+            "energized",
+            "social",
+            "stretched"
+          ],
+          "detailLines": [
+            "Updated: 2026-03-08T00:43:55.388Z"
+          ]
+        }
+      ]
+    },
+    "secondaryCards": [
+      {
+        "type": "contact",
+        "kicker": "Contact",
+        "title": "Weihao Lin",
+        "body": "Talked about builder communities, operator dashboards, and how SocialOS could support organiser follow-up.",
+        "subtitle": "",
+        "href": "/people/person_demo_lilei",
+        "badges": [
+          "london-hackathon",
+          "imperial",
+          "organiser"
+        ],
+        "detailLines": [
+          "Next follow-up: 2026-03-10T00:43:55.394Z",
+          "Updated: 2026-03-08T00:23:55.394Z"
+        ]
+      },
+      {
+        "type": "contact",
+        "kicker": "Ready to review",
+        "title": "Weihao Lin",
+        "body": "Draft short English follow-up note mentioning builder communities and operator dashboards.",
+        "subtitle": "Ready to review before saving",
+        "href": "",
+        "badges": [
+          "London builder event",
+          "builder communities",
+          "operator dashboards"
+        ],
+        "detailLines": [
+          "Context: Met at London builder event. Topics: builder communities, operator dashboards."
+        ]
+      },
+      {
+        "type": "event",
+        "kicker": "Event",
+        "title": "London builder-community organiser follow-up",
+        "body": "Turned one London organiser conversation into a SocialOS follow-up, draft, and reflection loop.",
+        "subtitle": "",
+        "href": "/drafts?eventId=event_demo_campaign",
+        "badges": [
+          "builders and community organisers"
+        ],
+        "detailLines": [
+          "Created: 2026-03-07T23:33:55.408Z"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "review-drafts",
+        "kind": "link",
+        "href": "/drafts?eventId=event_demo_campaign",
+        "label": "Review Drafts"
+      }
+    ]
+  },
+  "text": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards.",
+  "assets": [],
+  "captureDraft": {
+    "rawText": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards.",
+    "combinedText": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards.",
+    "source": "hackathon_proof_capture_2_2",
+    "personDraft": {
+      "name": "Weihao Lin",
+      "displayName": "Weihao Lin",
+      "isConfirmedName": true,
+      "requiresNameConfirmation": false,
+      "tags": [
+        "London builder event",
+        "builder communities",
+        "operator dashboards"
+      ],
+      "notes": "Follow-up needed re: builder communities and operator dashboards post-London builder event.",
+      "nextFollowUpAt": "",
+      "followUpSuggestion": "Draft short English follow-up note mentioning builder communities and operator dashboards.",
+      "identities": []
+    },
+    "selfCheckinDraft": {
+      "energy": 0,
+      "emotions": [
+        "neutral"
+      ],
+      "triggerText": "hackathon_proof_capture_2_2",
+      "reflection": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards."
+    },
+    "interactionDraft": {
+      "summary": "Met at London builder event. Topics: builder communities, operator dashboards.",
+      "happenedAt": "",
+      "evidence": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards."
+    },
+    "assets": [],
+    "extraction": {
+      "method": "model",
+      "model": "glm-5",
+      "provider": "glm"
+    }
+  },
+  "extraction": {
+    "method": "model",
+    "model": "glm-5",
+    "provider": "glm"
+  },
+  "relatedPeople": [
+    {
+      "personId": "person_demo_lilei",
+      "name": "Weihao Lin",
+      "tags": [
+        "london-hackathon",
+        "imperial",
+        "organiser",
+        "builder-community",
+        "tianjin",
+        "ic"
+      ],
+      "notes": "London builder-community organiser at a UK university. Friendly and easy to collaborate with. Shared public social profiles for the demo.",
+      "nextFollowUpAt": "2026-03-10T00:43:55.394Z",
+      "updatedAt": "2026-03-08T00:23:55.394Z",
+      "score": 4.7279,
+      "evidenceSnippet": "Talked about builder communities, operator dashboards, and how SocialOS could support organiser follow-up."
+    },
+    {
+      "personId": "person_demo_vivian_qiao",
+      "name": "Vivian Qiao",
+      "tags": [
+        "lawyer",
+        "ip",
+        "cross-border",
+        "partner",
+        "chengdu"
+      ],
+      "notes": "Independent lawyer focused on commercial and intellectual-property work. Met through a professional networking event. Later continued the conversation over a meal. Trusted partner contact for the fictional demo.",
+      "nextFollowUpAt": "2026-03-13T00:43:55.398Z",
+      "updatedAt": "2026-03-08T00:03:55.398Z",
+      "score": 0.8762,
+      "evidenceSnippet": "Met at a professional networking event."
+    },
+    {
+      "personId": "person_demo_helen_foster",
+      "name": "Helen Foster",
+      "tags": [
+        "enterprise",
+        "innovation",
+        "bristol",
+        "ecef"
+      ],
+      "notes": "University enterprise and innovation lead. Organises a fictional early-career fellowship programme, and I am one of the recipients.",
+      "nextFollowUpAt": "2026-03-18T00:43:55.407Z",
+      "updatedAt": "2026-03-07T22:43:55.407Z",
+      "score": 0.8762,
+      "evidenceSnippet": "Met through a fictional early-career fellowship programme."
+    },
+    {
+      "personId": "person_demo_yutong_chen",
+      "name": "Yutong Chen",
+      "tags": [
+        "bristol",
+        "lecturer",
+        "dynamics",
+        "merchant-venturers"
+      ],
+      "notes": "Lecturer at the University of a UK university city. Met in the a university mathematics group staff kitchen during a dynamics workshop. Shared her first-year experiences. I want to invite her for lunch or dinner. Office is in the Merchant Venturers Build…",
+      "nextFollowUpAt": "2026-03-11T00:43:55.406Z",
+      "updatedAt": "2026-03-07T22:53:55.406Z",
+      "score": 0.821,
+      "evidenceSnippet": "Met during a fictional dynamics workshop."
+    }
+  ],
+  "relatedEvents": [
+    {
+      "eventId": "event_demo_campaign",
+      "title": "London builder-community organiser follow-up",
+      "payload": {
+        "audience": "builders and community organisers",
+        "language": "bilingual",
+        "tone": "clear and warm",
+        "links": [
+          "https://zhouyixiaoxiao.org/deck"
+        ],
+        "assets": [
+          "asset_demo_card"
+        ],
+        "details": {
+          "summary": "Turned one London organiser conversation into a SocialOS follow-up, draft, and reflection loop.",
+          "focus": "hackathons, builder communities, and operator dashboards"
+        }
+      },
+      "createdAt": "2026-03-07T23:33:55.408Z",
+      "score": 0.9105,
+      "snippet": "Turned one London organiser conversation into a SocialOS follow-up, draft, and reflection loop."
+    },
+    {
+      "eventId": "event_demo_chengdu_chamber_circle",
+      "title": "a Chinese city Chamber cross-border legal follow-up",
+      "payload": {
+        "audience": "cross-border founders and legal operators",
+        "language": "bilingual",
+        "tone": "professional and personal",
+        "details": {
+          "summary": "Captured the Vivian Qiao relationship thread from a a Chinese city Chamber event into a reusable follow-up context."
+        }
+      },
+      "createdAt": "2026-03-07T20:23:55.410Z",
+      "score": 0.5553,
+      "snippet": "Captured the Vivian Qiao relationship thread from a a Chinese city Chamber event into a reusable follow-up context."
+    },
+    {
+      "eventId": "event_demo_sf_ihealth_circle",
+      "title": "SF a fictional innovation event industry reflection",
+      "payload": {
+        "audience": "industry operators and alumni",
+        "language": "en",
+        "tone": "reflective",
+        "details": {
+          "summary": "Remembered the Ethan Gu conversation from a fictional innovation event in a US city and preserved the entrepreneurship narrative."
+        }
+      },
+      "createdAt": "2026-03-07T19:23:55.410Z",
+      "score": 0.4842,
+      "snippet": "Remembered the Ethan Gu conversation from a fictional innovation event in a US city and preserved the entrepreneurship narrative."
+    },
+    {
+      "eventId": "event_demo_exeter_industry_programme",
+      "title": "a UK university city research-industry programme",
+      "payload": {
+        "audience": "research and defence collaborators",
+        "language": "en",
+        "tone": "practical",
+        "details": {
+          "summary": "Captured Oliver Hart and Hannah Vogel in the same research-industry context."
+        }
+      },
+      "createdAt": "2026-03-07T16:03:55.412Z",
+      "score": 0.4842,
+      "snippet": "Captured Oliver Hart and Hannah Vogel in the same research-industry context."
+    }
+  ],
+  "relatedDrafts": [
+    {
+      "draftId": "draft_demo_linkedin",
+      "eventId": "event_demo_campaign",
+      "eventTitle": "London builder-community organiser follow-up",
+      "platform": "linkedin",
+      "platformLabel": "LinkedIn",
+      "platformShellLabel": "LinkedIn",
+      "language": "en",
+      "content": "I turned a real conversation with Weihao Lin and the London builder-community organiser circle into a local-first SocialOS flow: one note becomes relationship memory, linked events, platform-native drafts, and an evidence-backed mirror.",
+      "metadata": {
+        "capability": {
+          "supportLevel": "L2 Auto Publish (credentials gated)",
+          "entryTarget": "linkedin publish surface"
+        },
+        "publishPackage": {
+          "title": "LinkedIn demo package",
+          "body": "A reusable linkedin package for the London organiser follow-up event.",
+          "hashtags": [
+            "#SocialOS",
+            "#OpenClaw"
+          ],
+          "cta": "Reply if you want to compare notes.",
+          "entryTarget": "LinkedIn publish surface",
+          "supportLevel": "L1 Assisted",
+          "assetChecklist": [
+            "1 hero visual",
+            "1 follow-up note"
+          ],
+          "steps": [
+            "Copy content",
+            "Open platform entry",
+            "Post or mark manual complete"
+          ]
+        },
+        "validation": null
+      },
+      "capability": {
+        "supportLevel": "L2 Auto Publish (credentials gated)",
+        "entryTarget": "linkedin publish surface"
+      },
+      "publishPackage": {
+        "title": "LinkedIn demo package",
+        "body": "A reusable linkedin package for the London organiser follow-up event.",
+        "hashtags": [
+          "#SocialOS",
+          "#OpenClaw"
+        ],
+        "cta": "Reply if you want to compare notes.",
+        "entryTarget": "LinkedIn publish surface",
+        "supportLevel": "L1 Assisted",
+        "assetChecklist": [
+          "1 hero visual",
+          "1 follow-up note"
+        ],
+        "steps": [
+          "Copy content",
+          "Open platform entry",
+          "Post or mark manual complete"
+        ]
+      },
+      "validation": null,
+      "variants": [],
+      "createdAt": "2026-03-07T23:23:55.420Z",
+      "score": 0.47368421052631576,
+      "snippet": "I turned a real conversation with Weihao Lin and the London builder-community organiser circle into a local-first SocialOS flow: one note becomes relationship memory, linked events, pla…"
+    },
+    {
+      "draftId": "draft_demo_xiaohongshu",
+      "eventId": "event_demo_campaign",
+      "eventTitle": "London builder-community organiser follow-up",
+      "platform": "xiaohongshu",
+      "platformLabel": "Rednote",
+      "platformShellLabel": "Rednote",
+      "language": "zh",
+      "content": "This Rednote-ready draft turns one real London builder-community organiser conversation into a visual SocialOS story: one note becomes a contact card, an event trail, and fresh content ideas.",
+      "metadata": {
+        "capability": {
+          "supportLevel": "L1 Assisted",
+          "entryTarget": "xiaohongshu publish surface"
+        },
+        "publishPackage": {
+          "title": "Rednote demo package",
+          "body": "A reusable xiaohongshu package for the London organiser follow-up event.",
+          "hashtags": [
+            "#SocialOS",
+            "#OpenClaw"
+          ],
+          "cta": "Reply if you want to compare notes.",
+          "entryTarget": "Rednote publish surface",
+          "supportLevel": "L1 Assisted",
+          "assetChecklist": [
+            "1 hero visual",
+            "1 follow-up note"
+          ],
+          "steps": [
+            "Copy content",
+            "Open platform entry",
+            "Post or mark manual complete"
+          ]
+        },
+        "validation": null
+      },
+      "capability": {
+        "supportLevel": "L1 Assisted",
+        "entryTarget": "xiaohongshu publish surface"
+      },
+      "publishPackage": {
+        "title": "Rednote demo package",
+        "body": "A reusable xiaohongshu package for the London organiser follow-up event.",
+        "hashtags": [
+          "#SocialOS",
+          "#OpenClaw"
+        ],
+        "cta": "Reply if you want to compare notes.",
+        "entryTarget": "Rednote publish surface",
+        "supportLevel": "L1 Assisted",
+        "assetChecklist": [
+          "1 hero visual",
+          "1 follow-up note"
+        ],
+        "steps": [
+          "Copy content",
+          "Open platform entry",
+          "Post or mark manual complete"
+        ]
+      },
+      "validation": null,
+      "variants": [],
+      "createdAt": "2026-03-07T23:23:55.421Z",
+      "score": 0.3684210526315789,
+      "snippet": "This Rednote-ready draft turns one real London builder-community organiser conversation into a visual SocialOS story: one note becomes a contact card, an event trail, and fresh content id…"
+    },
+    {
+      "draftId": "draft_demo_instagram",
+      "eventId": "event_demo_campaign",
+      "eventTitle": "London builder-community organiser follow-up",
+      "platform": "instagram",
+      "platformLabel": "Instagram",
+      "platformShellLabel": "Instagram",
+      "language": "en",
+      "content": "Today I turned one real conversation with London builder-community organiser Weihao Lin into a SocialOS loop that keeps people, context, and follow-up alive.",
+      "metadata": {
+        "capability": {
+          "supportLevel": "L1 Assisted",
+          "entryTarget": "instagram publish surface"
+        },
+        "publishPackage": {
+          "title": "Instagram demo package",
+          "body": "A reusable instagram package for the London organiser follow-up event.",
+          "hashtags": [
+            "#SocialOS",
+            "#OpenClaw"
+          ],
+          "cta": "Reply if you want to compare notes.",
+          "entryTarget": "Instagram publish surface",
+          "supportLevel": "L1 Assisted",
+          "assetChecklist": [
+            "1 hero visual",
+            "1 follow-up note"
+          ],
+          "steps": [
+            "Copy content",
+            "Open platform entry",
+            "Post or mark manual complete"
+          ]
+        },
+        "validation": null
+      },
+      "capability": {
+        "supportLevel": "L1 Assisted",
+        "entryTarget": "instagram publish surface"
+      },
+      "publishPackage": {
+        "title": "Instagram demo package",
+        "body": "A reusable instagram package for the London organiser follow-up event.",
+        "hashtags": [
+          "#SocialOS",
+          "#OpenClaw"
+        ],
+        "cta": "Reply if you want to compare notes.",
+        "entryTarget": "Instagram publish surface",
+        "supportLevel": "L1 Assisted",
+        "assetChecklist": [
+          "1 hero visual",
+          "1 follow-up note"
+        ],
+        "steps": [
+          "Copy content",
+          "Open platform entry",
+          "Post or mark manual complete"
+        ]
+      },
+      "validation": null,
+      "variants": [],
+      "createdAt": "2026-03-07T23:23:55.420Z",
+      "score": 0.3684210526315789,
+      "snippet": "Today I turned one real conversation with London builder-community organiser Weihao Lin into a SocialOS loop that keeps people, context, and follow-up alive."
+    }
+  ],
+  "related": {
+    "people": [
+      {
+        "type": "contact",
+        "kicker": "Contact",
+        "title": "Weihao Lin",
+        "body": "Talked about builder communities, operator dashboards, and how SocialOS could support organiser follow-up.",
+        "subtitle": "",
+        "href": "/people/person_demo_lilei",
+        "badges": [
+          "london-hackathon",
+          "imperial",
+          "organiser"
+        ],
+        "detailLines": [
+          "Next follow-up: 2026-03-10T00:43:55.394Z",
+          "Updated: 2026-03-08T00:23:55.394Z"
+        ]
+      },
+      {
+        "type": "contact",
+        "kicker": "Contact",
+        "title": "Vivian Qiao",
+        "body": "Met at a professional networking event.",
+        "subtitle": "",
+        "href": "/people/person_demo_vivian_qiao",
+        "badges": [
+          "lawyer",
+          "ip",
+          "cross-border"
+        ],
+        "detailLines": [
+          "Next follow-up: 2026-03-13T00:43:55.398Z",
+          "Updated: 2026-03-08T00:03:55.398Z"
+        ]
+      },
+      {
+        "type": "contact",
+        "kicker": "Contact",
+        "title": "Helen Foster",
+        "body": "Met through a fictional early-career fellowship programme.",
+        "subtitle": "",
+        "href": "/people/person_demo_helen_foster",
+        "badges": [
+          "enterprise",
+          "innovation",
+          "bristol"
+        ],
+        "detailLines": [
+          "Next follow-up: 2026-03-18T00:43:55.407Z",
+          "Updated: 2026-03-07T22:43:55.407Z"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "type": "event",
+        "kicker": "Event",
+        "title": "London builder-community organiser follow-up",
+        "body": "Turned one London organiser conversation into a SocialOS follow-up, draft, and reflection loop.",
+        "subtitle": "",
+        "href": "/drafts?eventId=event_demo_campaign",
+        "badges": [
+          "builders and community organisers"
+        ],
+        "detailLines": [
+          "Created: 2026-03-07T23:33:55.408Z"
+        ]
+      },
+      {
+        "type": "event",
+        "kicker": "Event",
+        "title": "a Chinese city Chamber cross-border legal follow-up",
+        "body": "Captured the Vivian Qiao relationship thread from a a Chinese city Chamber event into a reusable follow-up context.",
+        "subtitle": "",
+        "href": "/drafts?eventId=event_demo_chengdu_chamber_circle",
+        "badges": [
+          "cross-border founders and legal operators"
+        ],
+        "detailLines": [
+          "Created: 2026-03-07T20:23:55.410Z"
+        ]
+      }
+    ],
+    "drafts": [
+      {
+        "type": "draft",
+        "kicker": "Draft",
+        "title": "LinkedIn · London builder-community organiser follow-up",
+        "body": "I turned a real conversation with Weihao Lin and the London builder-community organiser circle into a local-first SocialOS flow: one note becomes relationship memory, linked events, pla…",
+        "subtitle": "",
+        "href": "/drafts?eventId=event_demo_campaign",
+        "badges": [
+          "en",
+          "L1 Assisted"
+        ],
+        "detailLines": [
+          "Entry: LinkedIn publish surface"
+        ]
+      },
+      {
+        "type": "draft",
+        "kicker": "Draft",
+        "title": "Rednote · London builder-community organiser follow-up",
+        "body": "This Rednote-ready draft turns one real London builder-community organiser conversation into a visual SocialOS story: one note becomes a contact card, an event trail, and fresh content id…",
+        "subtitle": "",
+        "href": "/drafts?eventId=event_demo_campaign",
+        "badges": [
+          "zh",
+          "L1 Assisted"
+        ],
+        "detailLines": [
+          "Entry: Rednote publish surface"
+        ]
+      },
+      {
+        "type": "draft",
+        "kicker": "Draft",
+        "title": "Instagram · London builder-community organiser follow-up",
+        "body": "Today I turned one real conversation with London builder-community organiser Weihao Lin into a SocialOS loop that keeps people, context, and follow-up alive.",
+        "subtitle": "",
+        "href": "/drafts?eventId=event_demo_campaign",
+        "badges": [
+          "en",
+          "L1 Assisted"
+        ],
+        "detailLines": [
+          "Entry: Instagram publish surface"
+        ]
+      }
+    ],
+    "mirror": [
+      {
+        "type": "mirror",
+        "kicker": "Mirror",
+        "title": "Weekly reflection",
+        "body": "This week centered on energized (1), social (1), stretched (1). Strongest lift: After a day of strong product conversations, I felt energized and wanted to lock in the follow-up quickly. Watch-out: A…",
+        "subtitle": "",
+        "href": "/self-mirror",
+        "badges": [
+          "energized",
+          "social",
+          "stretched"
+        ],
+        "detailLines": [
+          "Updated: 2026-03-08T00:43:55.388Z"
+        ]
+      }
+    ]
+  },
+  "suggestedEvent": {
+    "title": "Follow-up with Weihao Lin",
+    "audience": "people interested in London builder event, builder communities, operator dashboards",
+    "languageStrategy": "platform-native",
+    "tone": "platform-native",
+    "payload": {
+      "focus": "contact follow-up",
+      "sourceType": "workspace-chat",
+      "personName": "Weihao Lin",
+      "personId": "person_demo_lilei",
+      "summary": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards.",
+      "combinedText": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards.",
+      "followUpSuggestion": "Draft short English follow-up note mentioning builder communities and operator dashboards."
+    }
+  },
+  "ui": {
+    "showMemoryAction": false,
+    "showEventSuggestion": false,
+    "people": [
+      {
+        "personId": "person_demo_lilei",
+        "name": "Weihao Lin",
+        "tags": [
+          "london-hackathon",
+          "imperial",
+          "organiser",
+          "builder-community",
+          "tianjin",
+          "ic"
+        ],
+        "notes": "London builder-community organiser at a UK university. Friendly and easy to collaborate with. Shared public social profiles for the demo.",
+        "nextFollowUpAt": "2026-03-10T00:43:55.394Z",
+        "updatedAt": "2026-03-08T00:23:55.394Z",
+        "score": 4.7279,
+        "evidenceSnippet": "Talked about builder communities, operator dashboards, and how SocialOS could support organiser follow-up."
+      }
+    ],
+    "events": [],
+    "coordination": [
+      {
+        "id": "memory",
+        "label": "People Memory Agent",
+        "status": "matched"
+      },
+      {
+        "id": "self",
+        "label": "Self Mirror Agent",
+        "status": "updated"
+      },
+      {
+        "id": "campaign",
+        "label": "Campaign Agent",
+        "status": "linked"
+      },
+      {
+        "id": "publisher",
+        "label": "Publisher Agent",
+        "status": "ready"
+      }
+    ]
+  },
+  "modelRouting": {
+    "requestedProvider": "glm",
+    "effectiveProvider": "glm",
+    "captureProvider": "glm",
+    "workspaceProvider": "glm",
+    "captureModel": "glm-5",
+    "workspaceModel": "glm-5",
+    "captureFallbackUsed": false,
+    "workspaceFallbackUsed": false,
+    "fallbackUsed": false,
+    "reason": "glm-configured"
+  },
+  "proofs": [
+    {
+      "id": "workspace-routing",
+      "bountyMode": "z-ai-general",
+      "provider": "glm",
+      "summary": "Workspace routing is ready for GLM-backed capture and answer shaping."
+    }
+  ],
+  "commitPayload": {
+    "text": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards.",
+    "source": "hackathon_proof_capture_2_2",
+    "assetIds": [],
+    "combinedText": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards.",
+    "personDraft": {
+      "name": "Weihao Lin",
+      "displayName": "Weihao Lin",
+      "isConfirmedName": true,
+      "requiresNameConfirmation": false,
+      "tags": [
+        "London builder event",
+        "builder communities",
+        "operator dashboards"
+      ],
+      "notes": "Follow-up needed re: builder communities and operator dashboards post-London builder event.",
+      "nextFollowUpAt": "",
+      "followUpSuggestion": "Draft short English follow-up note mentioning builder communities and operator dashboards.",
+      "identities": []
+    },
+    "selfCheckinDraft": {
+      "energy": 0,
+      "emotions": [
+        "neutral"
+      ],
+      "triggerText": "hackathon_proof_capture_2_2",
+      "reflection": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards."
+    },
+    "interactionDraft": {
+      "summary": "Met at London builder event. Topics: builder communities, operator dashboards.",
+      "happenedAt": "",
+      "evidence": "Write one short English follow-up note to Weihao Lin after the London builder event. Mention builder communities and operator dashboards."
+    },
+    "provider": "glm",
+    "bountyMode": "z-ai-general"
+  },
+  "recommendedDraftRequest": {
+    "platforms": [
+      "instagram",
+      "x",
+      "linkedin",
+      "zhihu",
+      "xiaohongshu",
+      "wechat_moments",
+      "wechat_official"
+    ],
+    "languages": [
+      "platform-native"
+    ],
+    "cta": "",
+    "provider": "glm",
+    "bountyMode": "z-ai-general"
+  },
+  "transcription": {
+    "openAiConfigured": true,
+    "audioAssets": 0,
+    "imageAssets": 0,
+    "transcribedAudioAssets": 0,
+    "needsTranscription": false,
+    "message": ""
+  },
+  "agentLanes": [
+    {
+      "id": "memory",
+      "label": "People Memory Agent",
+      "status": "matched",
+      "summary": "Found 4 contact match(es) connected to this message."
+    },
+    {
+      "id": "self",
+      "label": "Self Mirror Agent",
+      "status": "updated",
+      "summary": "Energy 0 with neutral signal."
+    },
+    {
+      "id": "campaign",
+      "label": "Campaign Agent",
+      "status": "linked",
+      "summary": "Matched 4 event/logbook item(s) you may want to reuse."
+    },
+    {
+      "id": "publisher",
+      "label": "Publisher Agent",
+      "status": "ready",
+      "summary": "Publisher stays staged until a chat turn is promoted into an event and drafts are generated."
+    }
+  ],
+  "latestMirror": {
+    "mirrorId": "mirror_demo_weekly",
+    "summaryText": "This week centered on energized (1), social (1), stretched (1). Strongest lift: After a day of strong product conversations, I felt energized and wanted to lock in the follow-up quickly. Watch-out: After a run of back-to-back conversations, I felt stretched and needed a recovery block before writing again. Next experiment: protect one follow-up block and one recovery block.",
+    "topThemes": [
+      {
+        "theme": "energized",
+        "count": 1
+      },
+      {
+        "theme": "social",
+        "count": 1
+      },
+      {
+        "theme": "stretched",
+        "count": 1
+      }
+    ]
+  },
+  "auditId": "audit_771348c398fd4f5a916230f972ccb38e",
+  "digestId": "digest_b6fd6bd4342c4913a53ca1995baa56a9"
+}

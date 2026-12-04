@@ -32,7 +32,7 @@ This document is the curated source of truth for the public VC deck served from 
 ## Slide Headlines
 1. `People, context, content, and self-understanding drift apart.`
 2. `A local-first relationship and identity operating system.`
-3. `Built for high-context people, and already grounded in a real network.`
+3. `Built for high-context people, and already grounded in a fictional network.`
 4. `One loop: capture, recall, express, hand off, reflect.`
 5. `The core loop already works.`
 6. `It combines Relationship OS, Content OS, and Self OS in one loop.`
@@ -53,7 +53,7 @@ This document is the curated source of truth for the public VC deck served from 
 ### 3. Who it is for
 - Define the wedge clearly.
 - Explain “high-context people” in plain language.
-- Show that the demo is seeded with real named relationships, not placeholders.
+- Show that the demo is seeded with fictional named personas, not placeholders.
 - Visual source: network cluster cards with named contacts, not a market-size chart.
 
 ### 4. Product loop

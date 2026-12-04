@@ -14,7 +14,7 @@ This folder contains curated, stable evidence copied out of volatile local runti
 
 ### Preview
 ![Workspace capture flow](evidence/socialos-demo-step01.png)
-![Contacts with real named network](evidence/socialos-demo-step02-contacts.png)
+![Contacts with fictional persona network](evidence/socialos-demo-step02-contacts.png)
 ![Draft generation flow](evidence/socialos-demo-step04.png)
 ![Queue and recall flow](evidence/socialos-demo-step08.png)
 ![Public bounty hub](evidence/hackathon-public-hub.png)
