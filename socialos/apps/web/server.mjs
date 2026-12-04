@@ -2961,7 +2961,7 @@ async function renderPeoplePage(page, requestUrl) {
           ${renderCommandBar({
             action: '/people',
             value: query,
-            placeholder: 'Find Sam from a UK university city, update Alex follow-up, or describe a new contact naturally.',
+            placeholder: 'Find Sam from Bristol, update Alex follow-up, or describe a new contact naturally.',
             hint: 'Search, create, or update a contact with one natural sentence.',
             submitLabel: 'Search'
           })}
@@ -3134,7 +3134,7 @@ async function renderDraftsPage(page, requestUrl) {
           <form class="query-form command-bar-form" method="GET" action="/drafts">
             ${renderFormField(
               'Event search',
-              `<input name="q" list="draft-event-suggestions" type="text" value="${escapeHtml(query)}" placeholder="The Sam follow-up from a UK university city, or last week’s meetup recap." />`,
+              `<input name="q" list="draft-event-suggestions" type="text" value="${escapeHtml(query)}" placeholder="The Sam follow-up from Bristol, or last week’s meetup recap." />`,
               'Search naturally or type an exact event name.'
             )}
             <datalist id="draft-event-suggestions">${datalistOptions}</datalist>
