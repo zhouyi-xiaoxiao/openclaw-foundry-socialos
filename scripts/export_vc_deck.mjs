@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const repoRoot = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const outputRoot = path.join(repoRoot, '.deck-site');
+const outputRoot = path.resolve(process.env.SOCIALOS_DECK_OUTPUT_DIR || path.join(repoRoot, '.deck-site'));
 const webBaseUrl = process.env.SOCIALOS_WEB_BASE_URL || 'http://127.0.0.1:4173';
 const evidenceRoot = path.join(repoRoot, 'socialos', 'docs', 'evidence');
 // The public site is served from GitHub Pages under the project path. Set
@@ -16,6 +16,8 @@ const basePath = customDomain
 const publicOrigin = customDomain
   ? `https://${customDomain}`
   : `https://zhouyi-xiaoxiao.github.io${basePath}`;
+const FAVICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SocialOS"><rect width="64" height="64" rx="14" fill="#15130F"/><path d="M18 22h28M18 32h20M18 42h28" fill="none" stroke="#F5F4F0" stroke-linecap="round" stroke-width="5"/></svg>`;
+const FAVICON_ICO_BASE64 = 'AAABAAEAEBAAAAAAIABzAAAAFgAAAIlQTkcNChoKAAAADUlIRFIAAAAQAAAAEAgGAAAAH/P/YQAAADpJREFUeJxjFBXm/89AAWCiRPMwMYAFXeDBw4cENSnIy1PPBYyURiMLKV5AdvoQ9cLgjAUmSl1AsQEAMjYN+0I4kNwAAAAASUVORK5CYII=';
 const bountyIds = ['claw-for-human', 'animoca', 'human-for-claw', 'z-ai-general', 'ai-agents-for-good'];
 
 async function ensureDir(target) {
@@ -140,6 +142,9 @@ async function main() {
 
   await fs.rm(outputRoot, { recursive: true, force: true });
   await ensureDir(outputRoot);
+  await writeFile(path.join(outputRoot, 'favicon.svg'), FAVICON_SVG);
+  // Keep a successful legacy favicon.ico response for browsers that request it by default.
+  await fs.writeFile(path.join(outputRoot, 'favicon.ico'), Buffer.from(FAVICON_ICO_BASE64, 'base64'));
 
   for (const page of htmlPages) {
     const html = await fetchText(page.source);
@@ -174,6 +179,8 @@ async function main() {
     exportedFiles: [
       ...htmlPages.map((page) => page.output),
       ...jsonExports.map((item) => item.output),
+      'favicon.svg',
+      'favicon.ico',
       '404.html',
       ...(customDomain ? ['CNAME'] : []),
       'llms.txt',

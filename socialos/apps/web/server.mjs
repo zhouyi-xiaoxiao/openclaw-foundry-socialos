@@ -34,6 +34,7 @@ const PUBLIC_API_SETUP_URL = `${PUBLIC_REPO_URL}/blob/main/socialos/docs/API_SET
 const PUBLIC_DECK_URL = 'https://zhouyi-xiaoxiao.github.io/openclaw-foundry-socialos/';
 const PUBLIC_OWNER_URL = 'https://zhouyixiaoxiao.com/';
 const PUBLIC_EVENT_LINE = 'Built in five days for the UK AI Agent Hack EP4, 5–9 March 2026.';
+const FAVICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SocialOS"><rect width="64" height="64" rx="14" fill="#15130F"/><path d="M18 22h28M18 32h20M18 42h28" fill="none" stroke="#F5F4F0" stroke-linecap="round" stroke-width="5"/></svg>`;
 let apiBaseUrlOverride = '';
 const fileTextCache = new Map();
 const dataUriCache = new Map();
@@ -640,7 +641,7 @@ function renderPanel(title, body, subtitle = '') {
     <section class="panel">
       <div class="panel-head">
         <div>
-          <h2>${escapeHtml(title)}</h2>
+          <h3>${escapeHtml(title)}</h3>
           ${subtitle ? `<p class="panel-subtitle">${escapeHtml(subtitle)}</p>` : ''}
         </div>
       </div>
@@ -4390,14 +4391,15 @@ function renderDeckNetworkCluster(cluster) {
   `;
 }
 
-function renderDeckSlide({ eyebrow = '', title, bodyHtml = '', visualHtml = '', footerHtml = '', notesHtml = '', shellClass = '' }) {
+function renderDeckSlide({ eyebrow = '', title, bodyHtml = '', visualHtml = '', footerHtml = '', notesHtml = '', shellClass = '', headingTag = 'h2' }) {
   const shellClassName = ['deck-slide-shell', shellClass].filter(Boolean).join(' ');
+  const safeHeadingTag = headingTag === 'h1' ? 'h1' : 'h2';
   return `
     <section>
       <div class="${shellClassName}">
         <div class="deck-slide-copy">
           ${eyebrow ? `<p class="deck-eyebrow">${escapeHtml(eyebrow)}</p>` : ''}
-          <h2>${escapeHtml(title)}</h2>
+          <${safeHeadingTag}>${escapeHtml(title)}</${safeHeadingTag}>
           ${bodyHtml}
           ${footerHtml ? `<div class="deck-footer-note">${footerHtml}</div>` : ''}
         </div>
@@ -4462,6 +4464,7 @@ function renderDeckDocument(requestUrl) {
     renderDeckSlide({
       eyebrow: 'Slide 1 · Problem',
       title: 'People, context, content, and self-understanding drift apart.',
+      headingTag: 'h1',
       bodyHtml: `
         <p class="deck-lead">High-context people do not struggle because they lack tools. They struggle because relationships, conversations, follow-up, content, and reflection fracture across chats, notes, screenshots, and memory.</p>
         <div class="deck-bullet-stack">
@@ -4792,20 +4795,22 @@ function renderDeckDocument(requestUrl) {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>SocialOS · pitch deck, March 2026</title>
     <meta name="description" content="SocialOS, a local-first relationship and identity operating system: the pitch deck from the UK AI Agent Hack EP4, March 2026." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" type="image/svg+xml" />
     <style>${revealCss}</style>
     <style>
       :root {
-        --deck-bg: #f6f0e5;
-        --deck-panel: rgba(255, 251, 245, 0.94);
-        --deck-panel-strong: rgba(255, 250, 244, 0.98);
-        --deck-ink: #172131;
-        --deck-ink-soft: #4f6075;
-        --deck-line: rgba(23, 33, 49, 0.12);
-        --deck-accent: #156f6a;
-        --deck-accent-soft: rgba(21, 111, 106, 0.12);
-        --deck-coral: #b55d34;
-        --deck-coral-soft: rgba(181, 93, 52, 0.14);
-        --deck-shadow: 0 24px 70px rgba(17, 30, 46, 0.12);
+        --deck-bg: #F5F4F0;
+        --deck-panel: #F5F4F0;
+        --deck-panel-strong: #F5F4F0;
+        --deck-ink: #15130F;
+        --deck-ink-soft: #5E5A52;
+        --deck-line: #D9D5CC;
+        --deck-accent: #8C3F2B;
+        --deck-accent-soft: rgba(140, 63, 43, 0.10);
+        --deck-coral: #8C3F2B;
+        --deck-coral-soft: rgba(140, 63, 43, 0.10);
+        --deck-shadow: none;
         --deck-radius-xl: 34px;
         --deck-radius-lg: 24px;
         --deck-radius-md: 18px;
@@ -4815,10 +4820,7 @@ function renderDeckDocument(requestUrl) {
       html, body {
         margin: 0;
         min-height: 100%;
-        background:
-          radial-gradient(circle at top left, rgba(21, 111, 106, 0.12), transparent 24%),
-          radial-gradient(circle at bottom right, rgba(181, 93, 52, 0.16), transparent 28%),
-          linear-gradient(180deg, #fbf7ef 0%, #f1ebdf 100%);
+        background: var(--deck-bg);
         color: var(--deck-ink);
         font-family: var(--deck-body);
       }
@@ -6553,6 +6555,26 @@ function renderDeckDocument(requestUrl) {
           color: var(--deck-ink-soft);
         }
       }
+      .deck-archive-meta { letter-spacing: 0.09em; font-size: 11px; color: var(--deck-ink-soft); }
+      .deck-ribbon, .deck-video-dock-toggle, .deck-video-dock-panel, .deck-check-list li, .deck-idea-pill, .deck-inline-pill, .deck-loop-card, .deck-problem-card, .deck-persona-card, .deck-network-card, .deck-proof-card, .deck-credibility-card, .deck-cta-card, .deck-quote-card, .deck-final-card, .deck-contrast-card { box-shadow: none; border-radius: 4px; }
+      .reveal h1, .reveal h2, .reveal h3 { hyphens: manual; word-break: normal; overflow-wrap: normal; text-wrap: balance; }
+      .reveal .slide-number { right: 110px; bottom: 22px; z-index: 5; padding: 4px 8px; background: var(--deck-bg); color: var(--deck-ink-soft); border: 1px solid var(--deck-line); border-radius: 3px; font-size: 13px; }
+      .reveal .controls { right: 24px; bottom: 18px; z-index: 6; }
+      @media (max-width: 720px) {
+        .deck-topbar { left: 18px; right: 18px; top: 14px; }
+        .deck-ribbon { align-items: flex-start; padding: 10px 12px; border-radius: 4px; }
+        .deck-archive-meta { line-height: 1.35; }
+        .deck-slide-shell, .reveal .slides > section { min-height: auto !important; height: auto !important; }
+        .reveal .slides > section { display: none !important; }
+        .reveal .slides > section.mobile-current { display: block !important; }
+        .deck-slide-shell { padding: 28px 18px 96px; gap: 22px; }
+        .reveal .slides > section:first-child .deck-slide-shell { padding-top: 90px; }
+        .reveal h1, .reveal h2 { font-size: clamp(34px, 10vw, 48px); line-height: 1.02; }
+        .reveal p, .reveal li, .reveal span { font-size: 17px; line-height: 1.5; }
+        .deck-mobile-pager { right: 18px; bottom: 14px; padding: 8px 10px; border-radius: 4px; }
+        .deck-mobile-pager button { width: 44px; height: 44px; border-radius: 3px; }
+        .deck-mobile-pager-output { min-width: 58px; }
+      }
       @media print {
         body {
           background: #fff;
@@ -6578,9 +6600,9 @@ function renderDeckDocument(requestUrl) {
           rehearsalMode
             ? `<span class="deck-status-pill">${escapeHtml(deckStatusLabel)}</span>
         <span>${escapeHtml(readOptionalString(deckStatus.generatedAt, 'generated status unavailable'))}</span>`
-            : `<span>Pitch deck · UK AI Agent Hack EP4 · March 2026</span>
+            : `<span class="deck-archive-meta">ARCHIVED PROTOTYPE · UK AI AGENT HACK EP4 · MARCH 2026 · ZHOUYI XIAOXIAO</span>
         <a class="deck-ribbon-link deck-ribbon-mobile" href="/hackathon/">Videos and proof</a>
-        <a class="deck-ribbon-link" href="${escapeHtml(PUBLIC_OWNER_URL)}">Xiaoxiao Zhouyi</a>`
+        <a class="deck-ribbon-link" href="${escapeHtml(PUBLIC_OWNER_URL)}">Zhouyi Xiaoxiao ↗</a>`
         }
       </div>
     </div>
@@ -6680,6 +6702,9 @@ function renderDeckDocument(requestUrl) {
         let mobileSyncFrame = null;
         let mobileProgrammaticScroll = false;
         const updateMobilePager = () => {
+          mobileSections.forEach((section, index) => {
+            section.classList.toggle('mobile-current', index === mobileCurrentIndex);
+          });
           if (mobileCurrentOutput) {
             mobileCurrentOutput.textContent = String(mobileCurrentIndex + 1) + ' / ' + String(mobileSections.length);
           }
@@ -6691,6 +6716,9 @@ function renderDeckDocument(requestUrl) {
           }
         };
         const syncMobileIndexFromScroll = () => {
+          if (mobileSections.every((section) => section.classList.contains('mobile-current') || getComputedStyle(section).display === 'none')) {
+            return;
+          }
           const viewportAnchor = window.scrollY + window.innerHeight * 0.35;
           let bestIndex = 0;
           let bestDistance = Number.POSITIVE_INFINITY;
@@ -9482,6 +9510,16 @@ async function routeRequest(req, res) {
 
   if (rawPath !== pathname) {
     sendRedirect(res, 308, pathname);
+    return;
+  }
+
+  if (pathname === '/favicon.svg' || pathname === '/favicon.ico') {
+    res.writeHead(200, {
+      'content-type': 'image/svg+xml; charset=utf-8',
+      'cache-control': 'public, max-age=86400',
+      'content-length': Buffer.byteLength(FAVICON_SVG),
+    });
+    res.end(FAVICON_SVG);
     return;
   }
 
