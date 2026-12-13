@@ -144,3 +144,27 @@ Status and test commands, and the archived hackathon preflight and proof-capture
 - [socialos/docs/EVIDENCE.md](socialos/docs/EVIDENCE.md)
 - [socialos/docs/SYSTEM_MANIFEST.json](socialos/docs/SYSTEM_MANIFEST.json)
 - [socialos/docs/DOCS_INDEX.md](socialos/docs/DOCS_INDEX.md)
+
+## FAQ / Common Questions
+
+### What runs locally?
+The web app, API, SQLite data store, seeded demo, local embedding fallback, and core relationship-memory workflow run on the user's machine.
+
+### Does it publish social content automatically?
+No. Drafts stay in a queue until a person approves them, and the repository keeps its dry-run and local-first posture.
+
+### How do REST and MCP fit?
+The local API is the application boundary. OpenClaw coordinates memory, safety checks, publishing policy, and reflections, while MCP-compatible integrations can call the local services.
+
+### Is the hosted site the product?
+No. GitHub Pages contains a read-only public proof and pitch site. The interactive product is intended to run locally.
+
+## Related Projects & Author
+
+This repository is part of a local-first agent and messaging portfolio.
+
+- [feishu-standin](https://github.com/zhouyi-xiaoxiao/feishu-standin)
+- [wechat-local-gateway](https://github.com/zhouyi-xiaoxiao/wechat-local-gateway)
+- [whatsapp-local-gateway](https://github.com/zhouyi-xiaoxiao/whatsapp-local-gateway)
+- [openclaw-foundry-socialos](https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos)
+- [Zhouyi Xiaoxiao](https://zhouyixiaoxiao.com/)

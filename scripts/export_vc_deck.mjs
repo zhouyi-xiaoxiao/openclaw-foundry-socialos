@@ -41,6 +41,60 @@ function withBasePath(html) {
   return html.replace(/(\s(?:href|src|action)=")\/(?!\/)/gu, `$1${basePath}/`);
 }
 
+const personEntity = {
+  '@type': 'Person',
+  '@id': 'https://zhouyixiaoxiao.com/#person',
+  name: 'Zhouyi Xiaoxiao',
+  alternateName: ['Xiaoxiao Zhouyi', '周易潇潇'],
+  url: 'https://zhouyixiaoxiao.com/',
+  jobTitle: 'PhD Researcher & R&D Scientist (AI)',
+  affiliation: { '@type': 'Organization', name: 'University of Bristol', url: 'https://www.bristol.ac.uk/' },
+  sameAs: [
+    'https://github.com/zhouyi-xiaoxiao',
+    'https://www.linkedin.com/in/zhouyixiaoxiao/',
+    'https://x.com/xiaoxiaozhouyi',
+    'https://research-information.bris.ac.uk/en/persons/xiaoxiao-zhouyi/',
+    'https://zhouyixiaoxiao.com/',
+  ],
+};
+
+function enrichHead(html, canonicalUrl) {
+  const description = 'SocialOS is a local-first prototype for relationship memory, grounded reflections, and approval-gated social drafts.';
+  const graph = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'SoftwareApplication',
+        name: 'SocialOS',
+        applicationCategory: 'ProductivityApplication',
+        operatingSystem: 'macOS, Linux',
+        url: canonicalUrl,
+        description,
+        author: { '@id': personEntity['@id'] },
+      },
+      personEntity,
+    ],
+  };
+  const head = `
+    <link rel="canonical" href="${canonicalUrl}" />
+    <meta name="description" content="${description}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SocialOS" />
+    <meta property="og:description" content="${description}" />
+    <meta property="og:url" content="${canonicalUrl}" />
+    <meta property="og:site_name" content="Zhouyi Xiaoxiao" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="SocialOS" />
+    <meta name="twitter:description" content="${description}" />
+    <script type="application/ld+json">${JSON.stringify(graph).replace(/</gu, '\\u003c')}</script>`;
+  return html.replace('</head>', `${head}\n  </head>`);
+}
+
+function canonicalFor(output) {
+  const relative = output.replace(/\/index\.html$/u, '').replace(/^index\.html$/u, '');
+  return `${publicOrigin}/${relative}`.replace(/\/$/u, '') + '/';
+}
+
 async function copyFile(sourcePath, outputPath) {
   const content = await fs.readFile(sourcePath, 'utf8');
   await writeFile(outputPath, content);
@@ -89,7 +143,7 @@ async function main() {
 
   for (const page of htmlPages) {
     const html = await fetchText(page.source);
-    await writeFile(path.join(outputRoot, page.output), withBasePath(html));
+    await writeFile(path.join(outputRoot, page.output), enrichHead(withBasePath(html), canonicalFor(page.output)));
   }
 
   for (const item of jsonExports) {
@@ -100,7 +154,16 @@ async function main() {
   if (customDomain) {
     await writeFile(path.join(outputRoot, 'CNAME'), `${customDomain}\n`);
   }
-  await writeFile(path.join(outputRoot, 'robots.txt'), ['User-agent: *', 'Allow: /'].join('\n') + '\n');
+  await writeFile(path.join(outputRoot, 'llms.txt'), `# SocialOS\n> A local-first prototype that turns notes and encounters into structured relationship memory, reflections, and drafts held for human approval.\n\n- Public site: ${publicOrigin}/\n- Repository: https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos\n- Author: https://zhouyixiaoxiao.com/\n- Local quickstart: https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos#run-it-locally\n- Architecture: https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos/blob/main/socialos/docs/ARCHITECTURE.md\n- Evidence: https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos/tree/main/socialos/docs/evidence\n- The hosted site is read-only. The interactive product runs locally.\n`);
+  const sitemapPages = htmlPages.map((page) => `  <url><loc>${canonicalFor(page.output)}</loc><lastmod>2026-12-13</lastmod></url>`).join('\n');
+  await writeFile(path.join(outputRoot, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapPages}\n</urlset>\n`);
+  await writeFile(path.join(outputRoot, 'robots.txt'), [
+    'User-agent: OAI-SearchBot', 'Allow: /', '', 'User-agent: ChatGPT-User', 'Allow: /', '',
+    'User-agent: PerplexityBot', 'Allow: /', '', 'User-agent: Claude-SearchBot', 'Allow: /', '',
+    'User-agent: Googlebot', 'Allow: /', '', 'User-agent: Applebot', 'Allow: /', '',
+    'User-agent: Bingbot', 'Allow: /', '', 'User-agent: *', 'Allow: /', '',
+    `Sitemap: ${publicOrigin}/sitemap.xml`,
+  ].join('\n') + '\n');
 
   const statusPayload = {
     generatedAt: new Date().toISOString(),
@@ -113,6 +176,8 @@ async function main() {
       ...jsonExports.map((item) => item.output),
       '404.html',
       ...(customDomain ? ['CNAME'] : []),
+      'llms.txt',
+      'sitemap.xml',
       'robots.txt',
     ],
   };

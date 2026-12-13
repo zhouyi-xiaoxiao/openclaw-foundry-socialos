@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "SocialOS"
+message: "If you use this software, please cite the repository."
+type: software
+authors:
+  - family-names: Zhouyi
+    given-names: Xiaoxiao
+    affiliation: University of Bristol
+    website: https://zhouyixiaoxiao.com/
+repository-code: https://zhouyi-xiaoxiao.github.io/openclaw-foundry-socialos/
+url: https://zhouyi-xiaoxiao.github.io/openclaw-foundry-socialos/
+license: MIT
+keywords:
+  - socialos
+  - openclaw
+  - local-first
+  - agent-orchestration
+  - relationship-memory
+  - mcp
+  - sqlite
+  - privacy
+  - dry-run
+  - hackathon
+abstract: "A local-first SocialOS prototype that turns notes, voice memos, screenshots, and encounters into structured memory, reflections, and approval-gated drafts."

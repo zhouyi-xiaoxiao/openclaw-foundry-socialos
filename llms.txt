@@ -1,0 +1,35 @@
+# SocialOS
+> A local-first SocialOS prototype that turns notes, voice memos, screenshots, and encounters into structured memory, reflections, and approval-gated drafts.
+
+## Scope
+
+A local-first SocialOS prototype that turns notes, voice memos, screenshots, and encounters into structured memory, reflections, and approval-gated drafts.
+
+## Architecture
+
+Repository: https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos
+Local-first boundaries and existing disclaimers are authoritative.
+
+## Quickstart
+
+`bash scripts/quickstart.sh`, `bash scripts/test.sh`, and `node scripts/export_vc_deck.mjs`
+
+## Interfaces
+
+REST is the direct programmatic interface where documented. MCP exposes named tools for compatible agent clients. Use the repository documentation for exact routes and permissions.
+
+## Safety and privacy
+
+Keep credentials and message archives local, use only data you are entitled to process, and review the project disclaimer before enabling writes or external providers.
+
+## Related projects
+
+- feishu-standin: https://github.com/zhouyi-xiaoxiao/feishu-standin
+- wechat-local-gateway: https://github.com/zhouyi-xiaoxiao/wechat-local-gateway
+- whatsapp-local-gateway: https://github.com/zhouyi-xiaoxiao/whatsapp-local-gateway
+- openclaw-foundry-socialos: https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos
+- Author and canonical profile: https://zhouyixiaoxiao.com/
+
+## Citation
+
+- Cite SocialOS with `CITATION.cff`.
