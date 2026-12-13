@@ -6567,8 +6567,8 @@ function renderDeckDocument(requestUrl) {
         .deck-slide-shell, .reveal .slides > section { min-height: auto !important; height: auto !important; }
         .reveal .slides > section { display: none !important; }
         .reveal .slides > section.mobile-current { display: block !important; }
-        .deck-slide-shell { padding: 28px 18px 96px; gap: 22px; }
-        .reveal .slides > section:first-child .deck-slide-shell { padding-top: 90px; }
+        .deck-slide-shell { padding: 148px 18px 116px; gap: 22px; }
+        .reveal .slides > section:first-child .deck-slide-shell { padding-top: 148px; }
         .reveal h1, .reveal h2 { font-size: clamp(34px, 10vw, 48px); line-height: 1.02; }
         .reveal p, .reveal li, .reveal span { font-size: 17px; line-height: 1.5; }
         .deck-mobile-pager { right: 18px; bottom: 14px; padding: 8px 10px; border-radius: 4px; }
