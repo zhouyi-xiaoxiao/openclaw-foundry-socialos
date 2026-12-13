@@ -26,7 +26,7 @@ The scripts read provider keys from macOS Keychain by default:
 Run:
 
 ```bash
-cd /Users/zhouyixiaoxiao/openclaw-foundry-socialos
+cd openclaw-foundry-socialos   # the repository root
 bash scripts/hackathon_live.sh env-check
 ```
 

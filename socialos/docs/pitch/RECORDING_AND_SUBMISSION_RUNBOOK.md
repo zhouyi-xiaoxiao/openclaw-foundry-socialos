@@ -6,7 +6,7 @@ This is the final execution document for recording and submitting the five DoraH
 Run:
 
 ```bash
-cd /Users/zhouyixiaoxiao/openclaw-foundry-socialos
+cd openclaw-foundry-socialos   # the repository root
 bash scripts/hackathon_preflight.sh
 ```
 
